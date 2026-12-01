@@ -1,5 +1,6 @@
 <?php
 declare(strict_types=1);
+// Variables y Métodos = camelCase
 
 /**
  * Ejercicio 11: CuentaBancaria
@@ -58,7 +59,8 @@ class CuentaBancaria
 
 // Creación de instancia y asignación de valores
 $cuenta = new CuentaBancaria();
-$cuenta->setTitular('Andrea Morales');
+// $cuenta->titular = 'Andrea Morales';
+ $cuenta->setTitular('Andrea Morales');
 
 // Ejecución de pruebas y salida en pantalla
 echo "<h3>Cuenta Bancaria de {$cuenta->getTitular()}</h3><br>\n";
