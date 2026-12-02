@@ -1,11 +1,15 @@
 <?php
 class Casino{
+
+    //Atributos
     public string $cliente;
     public string $juego;
     private float $saldo;
     private string $cuentaBancaria;
     private int $documento;
     
+
+    //Métodos Getter y Setter
     public function setSaldo(float $saldo): void{
         $this->saldo=$saldo;
     }
