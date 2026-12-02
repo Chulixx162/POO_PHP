@@ -1,6 +1,7 @@
 <?php
 
 declare(strict_types=1);
+namespace ejercicio35;
 
 /**
  * Ejercicio 35: Empleado y Gerente
